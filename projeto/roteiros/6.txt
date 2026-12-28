@@ -1,0 +1,74 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem cidade
+espera 100
+foto h1
+ate cidade 100
+vai 0.5 64 44
+olha 180 -8
+espera 60
+foto h2
+anda 0.5 10 2 400
+olha 0 -5
+foto h3_apaga
+olha 180 -15
+foto h4_praca
+ate hospital 200
+vai -58 64 0.5
+olha 90 -10
+espera 60
+foto h5_cine
+vai -66 64 0.5
+olha 90 0
+espera 60
+foto h6_cine
+vai 50 64 0.5
+olha -90 -10
+espera 60
+foto h7_hosp
+alvo
+ate fichas 200
+vai 74.5 64 0.5
+olha -90 0
+espera 60
+foto h8
+espera 60
+foto h8b
+enquanto fichas
+fecha
+ate arquivo 400
+fecha
+vai 106.5 64 -6.5
+olha 180 0
+espera 20
+foto h9_escada
+anda 105.5 -10.5 .7 200
+olha -90 -10
+espera 4
+foto h9b_escada
+anda 111.4 -10.5 .7 200
+anda 111.4 -6 1 200
+onde
+foto h10_topo
+vai 90 69 0.5
+olha -90 0
+espera 40
+foto h11
+alvo
+espera 12
+foto h12_hoje
+fecha
+espera 60
+olha 0 0
+espera 10
+olha 100 0
+filme semrosto 160 10
+vai 103 64 0.5
+olha 90 0
+espera 40
+foto h14_corredor
+alvo
+ate mapa 200
+fim

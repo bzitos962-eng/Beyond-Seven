@@ -1,0 +1,29 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem casas
+espera 60
+pega 0
+espera 20
+pega 1
+espera 20
+pega 2
+espera 20
+pega 3
+espera 20
+pega 4
+espera 20
+pega 5
+espera 20
+foto pilhas
+vai -65.5 64 0.5
+espera 30
+olha 90 0
+foto cinema
+cmd alem fichas
+espera 60
+vai 74.5 64 0.5
+espera 40
+foto fim
+fim

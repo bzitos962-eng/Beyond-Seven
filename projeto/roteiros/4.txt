@@ -1,0 +1,76 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem casas
+ate casas 400
+vai -20 64 79
+olha 170 5
+espera 40
+foto c1
+alvo
+espera 12
+foto c2_jornal
+fecha
+espera 90
+vai -38.5 64 89.5
+olha 0 5
+espera 30
+foto c3
+enquanto casas
+fecha
+ate parede 300
+fecha
+vai -55.5 64 75.5
+olha 180 5
+espera 10
+camera
+espera 20
+foto c4_marca
+bate
+espera 14
+foto c5_foto
+ate pier 200
+camera
+espera 100
+vai -64 64 77.5
+olha 150 0
+espera 40
+foto c6_igreja
+vai -70.5 64 78.5
+olha 180 0
+camera
+espera 20
+foto c7_pass
+bate
+espera 20
+foto c8_achou
+camera
+vai -86 64 84.5
+olha 90 5
+espera 60
+foto c9_lago
+alvo
+olha 90 5
+filme agua 130 5
+filme pego 200 10
+ate pier 300
+onde
+foto volta
+espera 200
+alvo
+ate correr 300
+olha 90 5
+filme rasteja 24 6
+anda -50 84.5 2 600
+ate posto 300
+espera 20
+foto c10
+celular
+espera 14
+clica .5 .88
+foto c11
+clica .445 .88
+espera 4
+foto c12
+fim

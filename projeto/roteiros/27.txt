@@ -1,0 +1,11 @@
+novo
+quieto
+espera 40
+cmd alem fim
+espera 260
+tecla jump 1
+espera 6
+tecla jump 0
+espera 60
+foto pulou
+fim

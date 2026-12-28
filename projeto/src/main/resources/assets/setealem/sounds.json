@@ -1,0 +1,706 @@
+{
+ "motor": {
+  "sounds": [
+   {
+    "name": "setealem:motor",
+    "stream": true
+   }
+  ]
+ },
+ "dentro": {
+  "sounds": [
+   {
+    "name": "setealem:dentro",
+    "stream": true
+   }
+  ]
+ },
+ "freio": {
+  "sounds": [
+   {
+    "name": "setealem:freio",
+    "stream": false
+   }
+  ]
+ },
+ "porta_onibus": {
+  "sounds": [
+   {
+    "name": "setealem:porta_onibus",
+    "stream": false
+   }
+  ]
+ },
+ "parte": {
+  "sounds": [
+   {
+    "name": "setealem:parte",
+    "stream": true
+   }
+  ]
+ },
+ "vento": {
+  "sounds": [
+   {
+    "name": "setealem:vento",
+    "stream": true
+   }
+  ]
+ },
+ "grilos": {
+  "sounds": [
+   {
+    "name": "setealem:grilos",
+    "stream": true
+   }
+  ]
+ },
+ "chuva": {
+  "sounds": [
+   {
+    "name": "setealem:chuva",
+    "stream": true
+   }
+  ]
+ },
+ "tensao": {
+  "sounds": [
+   {
+    "name": "setealem:tensao",
+    "stream": true
+   }
+  ]
+ },
+ "escuro": {
+  "sounds": [
+   {
+    "name": "setealem:escuro",
+    "stream": true
+   }
+  ]
+ },
+ "horror": {
+  "sounds": [
+   {
+    "name": "setealem:horror",
+    "stream": true
+   }
+  ]
+ },
+ "sinistro": {
+  "sounds": [
+   {
+    "name": "setealem:sinistro",
+    "stream": true
+   }
+  ]
+ },
+ "tunel": {
+  "sounds": [
+   {
+    "name": "setealem:tunel",
+    "stream": true
+   }
+  ]
+ },
+ "lampada": {
+  "sounds": [
+   {
+    "name": "setealem:lampada",
+    "stream": true
+   }
+  ]
+ },
+ "lago": {
+  "sounds": [
+   {
+    "name": "setealem:lago",
+    "stream": true
+   }
+  ]
+ },
+ "piano": {
+  "sounds": [
+   {
+    "name": "setealem:piano",
+    "stream": true
+   }
+  ]
+ },
+ "final": {
+  "sounds": [
+   {
+    "name": "setealem:final",
+    "stream": true
+   }
+  ]
+ },
+ "caixinha": {
+  "sounds": [
+   {
+    "name": "setealem:caixinha",
+    "stream": true
+   }
+  ]
+ },
+ "susto1": {
+  "sounds": [
+   {
+    "name": "setealem:susto1",
+    "stream": false
+   }
+  ]
+ },
+ "susto2": {
+  "sounds": [
+   {
+    "name": "setealem:susto2",
+    "stream": false
+   }
+  ]
+ },
+ "susto3": {
+  "sounds": [
+   {
+    "name": "setealem:susto3",
+    "stream": false
+   }
+  ]
+ },
+ "golpe1": {
+  "sounds": [
+   {
+    "name": "setealem:golpe1",
+    "stream": false
+   }
+  ]
+ },
+ "golpe2": {
+  "sounds": [
+   {
+    "name": "setealem:golpe2",
+    "stream": false
+   }
+  ]
+ },
+ "golpe3": {
+  "sounds": [
+   {
+    "name": "setealem:golpe3",
+    "stream": false
+   }
+  ]
+ },
+ "grito": {
+  "sounds": [
+   {
+    "name": "setealem:grito",
+    "stream": false
+   }
+  ]
+ },
+ "fantasma": {
+  "sounds": [
+   {
+    "name": "setealem:fantasma",
+    "stream": false
+   }
+  ]
+ },
+ "rosnado": {
+  "sounds": [
+   {
+    "name": "setealem:rosnado",
+    "stream": false
+   }
+  ]
+ },
+ "afogado": {
+  "sounds": [
+   {
+    "name": "setealem:afogado",
+    "stream": false
+   }
+  ]
+ },
+ "sussurro": {
+  "sounds": [
+   {
+    "name": "setealem:sussurro",
+    "stream": false
+   }
+  ]
+ },
+ "vozes": {
+  "sounds": [
+   {
+    "name": "setealem:vozes",
+    "stream": true
+   }
+  ]
+ },
+ "estatica": {
+  "sounds": [
+   {
+    "name": "setealem:estatica",
+    "stream": true
+   }
+  ]
+ },
+ "sintonia": {
+  "sounds": [
+   {
+    "name": "setealem:sintonia",
+    "stream": true
+   }
+  ]
+ },
+ "orelhao": {
+  "sounds": [
+   {
+    "name": "setealem:orelhao",
+    "stream": false
+   }
+  ]
+ },
+ "vibra": {
+  "sounds": [
+   {
+    "name": "setealem:vibra",
+    "stream": false
+   }
+  ]
+ },
+ "camera": {
+  "sounds": [
+   {
+    "name": "setealem:camera",
+    "stream": false
+   }
+  ]
+ },
+ "clique": {
+  "sounds": [
+   {
+    "name": "setealem:clique",
+    "stream": false
+   }
+  ]
+ },
+ "range": {
+  "sounds": [
+   {
+    "name": "setealem:range",
+    "stream": false
+   }
+  ]
+ },
+ "batida": {
+  "sounds": [
+   {
+    "name": "setealem:batida",
+    "stream": false
+   }
+  ]
+ },
+ "passos": {
+  "sounds": [
+   {
+    "name": "setealem:passos",
+    "stream": false
+   }
+  ]
+ },
+ "correndo": {
+  "sounds": [
+   {
+    "name": "setealem:correndo",
+    "stream": false
+   }
+  ]
+ },
+ "molhados": {
+  "sounds": [
+   {
+    "name": "setealem:molhados",
+    "stream": false
+   }
+  ]
+ },
+ "coracao": {
+  "sounds": [
+   {
+    "name": "setealem:coracao",
+    "stream": false
+   }
+  ]
+ },
+ "respira": {
+  "sounds": [
+   {
+    "name": "setealem:respira",
+    "stream": false
+   }
+  ]
+ },
+ "folego": {
+  "sounds": [
+   {
+    "name": "setealem:folego",
+    "stream": false
+   }
+  ]
+ },
+ "metal1": {
+  "sounds": [
+   {
+    "name": "setealem:metal1",
+    "stream": false
+   }
+  ]
+ },
+ "metal2": {
+  "sounds": [
+   {
+    "name": "setealem:metal2",
+    "stream": false
+   }
+  ]
+ },
+ "gerador": {
+  "sounds": [
+   {
+    "name": "setealem:gerador",
+    "stream": true
+   }
+  ]
+ },
+ "trem": {
+  "sounds": [
+   {
+    "name": "setealem:trem",
+    "stream": true
+   }
+  ]
+ },
+ "sino": {
+  "sounds": [
+   {
+    "name": "setealem:sino",
+    "stream": true
+   }
+  ]
+ },
+ "uivo": {
+  "sounds": [
+   {
+    "name": "setealem:uivo",
+    "stream": false
+   }
+  ]
+ },
+ "coruja": {
+  "sounds": [
+   {
+    "name": "setealem:coruja",
+    "stream": false
+   }
+  ]
+ },
+ "papel": {
+  "sounds": [
+   {
+    "name": "setealem:papel",
+    "stream": false
+   }
+  ]
+ },
+ "pega": {
+  "sounds": [
+   {
+    "name": "setealem:pega",
+    "stream": false
+   }
+  ]
+ },
+ "chaves": {
+  "sounds": [
+   {
+    "name": "setealem:chaves",
+    "stream": false
+   }
+  ]
+ },
+ "alicate": {
+  "sounds": [
+   {
+    "name": "setealem:alicate",
+    "stream": false
+   }
+  ]
+ },
+ "destranca": {
+  "sounds": [
+   {
+    "name": "setealem:destranca",
+    "stream": false
+   }
+  ]
+ },
+ "trancada": {
+  "sounds": [
+   {
+    "name": "setealem:trancada",
+    "stream": false
+   }
+  ]
+ },
+ "corta": {
+  "sounds": [
+   {
+    "name": "setealem:corta",
+    "stream": false
+   }
+  ]
+ },
+ "corrente": {
+  "sounds": [
+   {
+    "name": "setealem:corrente",
+    "stream": false
+   }
+  ]
+ },
+ "gaveta": {
+  "sounds": [
+   {
+    "name": "setealem:gaveta",
+    "stream": false
+   }
+  ]
+ },
+ "lixo": {
+  "sounds": [
+   {
+    "name": "setealem:lixo",
+    "stream": false
+   }
+  ]
+ },
+ "fone_tira": {
+  "sounds": [
+   {
+    "name": "setealem:fone_tira",
+    "stream": false
+   }
+  ]
+ },
+ "fone_poe": {
+  "sounds": [
+   {
+    "name": "setealem:fone_poe",
+    "stream": false
+   }
+  ]
+ },
+ "gravador": {
+  "sounds": [
+   {
+    "name": "setealem:gravador",
+    "stream": false
+   }
+  ]
+ },
+ "despeja": {
+  "sounds": [
+   {
+    "name": "setealem:despeja",
+    "stream": false
+   }
+  ]
+ },
+ "porta_metal": {
+  "sounds": [
+   {
+    "name": "setealem:porta_metal",
+    "stream": false
+   }
+  ]
+ },
+ "acende": {
+  "sounds": [
+   {
+    "name": "setealem:acende",
+    "stream": false
+   }
+  ]
+ },
+ "vidro_bate": {
+  "sounds": [
+   {
+    "name": "setealem:vidro_bate",
+    "stream": false
+   }
+  ]
+ },
+ "vidro_quebra": {
+  "sounds": [
+   {
+    "name": "setealem:vidro_quebra",
+    "stream": false
+   }
+  ]
+ },
+ "bate_porta": {
+  "sounds": [
+   {
+    "name": "setealem:bate_porta",
+    "stream": false
+   }
+  ]
+ },
+ "ossos": {
+  "sounds": [
+   {
+    "name": "setealem:ossos",
+    "stream": false
+   }
+  ]
+ },
+ "ossos2": {
+  "sounds": [
+   {
+    "name": "setealem:ossos2",
+    "stream": false
+   }
+  ]
+ },
+ "galho": {
+  "sounds": [
+   {
+    "name": "setealem:galho",
+    "stream": false
+   }
+  ]
+ },
+ "arranha": {
+  "sounds": [
+   {
+    "name": "setealem:arranha",
+    "stream": false
+   }
+  ]
+ },
+ "agua": {
+  "sounds": [
+   {
+    "name": "setealem:agua",
+    "stream": false
+   }
+  ]
+ },
+ "bafo": {
+  "sounds": [
+   {
+    "name": "setealem:bafo",
+    "stream": false
+   }
+  ]
+ },
+ "geme": {
+  "sounds": [
+   {
+    "name": "setealem:geme",
+    "stream": false
+   }
+  ]
+ },
+ "puxa": {
+  "sounds": [
+   {
+    "name": "setealem:puxa",
+    "stream": false
+   }
+  ]
+ },
+ "liga": {
+  "sounds": [
+   {
+    "name": "setealem:liga",
+    "stream": false
+   }
+  ]
+ },
+ "passo": {
+  "sounds": [
+   {
+    "name": "setealem:passo",
+    "stream": false
+   }
+  ]
+ },
+ "passo_agua": {
+  "sounds": [
+   {
+    "name": "setealem:passo_agua",
+    "stream": false
+   }
+  ]
+ },
+ "carro_passa": {
+  "sounds": [
+   {
+    "name": "setealem:carro_passa",
+    "stream": false
+   }
+  ]
+ },
+ "buzina": {
+  "sounds": [
+   {
+    "name": "setealem:buzina",
+    "stream": false
+   }
+  ]
+ },
+ "apaga": {
+  "sounds": [
+   "setealem:apaga"
+  ]
+ },
+ "pisada": {
+  "sounds": [
+   "setealem:pisada"
+  ]
+ },
+ "pancada": {
+  "sounds": [
+   "setealem:pancada"
+  ]
+ },
+ "sai_agua": {
+  "sounds": [
+   "setealem:sai_agua"
+  ]
+ },
+ "berro_passageiro": {
+  "sounds": [
+   "setealem:berro_passageiro"
+  ]
+ },
+ "berro_observador": {
+  "sounds": [
+   "setealem:berro_observador"
+  ]
+ },
+ "berro_afogado": {
+  "sounds": [
+   "setealem:berro_afogado"
+  ]
+ },
+ "berro_sem_rosto": {
+  "sounds": [
+   "setealem:berro_sem_rosto"
+  ]
+ }
+}

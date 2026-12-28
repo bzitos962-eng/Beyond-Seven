@@ -1,0 +1,41 @@
+novo
+quieto
+gui 0
+espera 40
+cmd alem esperar
+espera 60
+vai 605.6 64 5.5
+olha -70 10
+espera 30
+foto ponto
+vai 606.2 64 9.5
+olha -110 25
+espera 10
+foto ponto2
+cmd alem horario
+espera 60
+vai 3 64 142
+olha -75 8
+espera 30
+foto parada
+vai 6 64 146
+olha -110 30
+espera 10
+foto parada2
+vai -70.5 64 78
+olha 180 20
+espera 60
+foto igreja
+vai 6.9 64 7
+olha 0 15
+espera 60
+foto praca
+vai 5 64 -61
+olha 180 20
+espera 60
+foto estacao
+vai -13 64 -324
+olha 180 20
+espera 60
+foto garagem
+fim

@@ -1,0 +1,50 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem horario
+espera 60
+foto p1
+olha 90 0
+espera 10
+foto p2
+olha 180 -5
+espera 10
+foto p3
+alvo
+espera 14
+foto p4_doc
+fecha
+ate pilhas 300
+alvo
+ate telefone 200
+espera 150
+olha 90 0
+espera 10
+foto p5
+alvo
+espera 100
+foto p5b
+espera 500
+olha 180 -5
+espera 20
+foto p6_vulto
+ate alicate 900
+alvo
+ate portao 200
+foto p7
+espera 100
+alvo
+ate vila 200
+espera 40
+foto p8
+vai 0.5 64 100
+olha 200 0
+espera 60
+foto p9_estrada
+vai -12 64 84.5
+olha 90 0
+espera 60
+foto p10_vila
+ate casas 300
+fim

@@ -1,0 +1,4 @@
+novo
+motor
+espera 40
+sair

@@ -1,0 +1,20 @@
+espera 100
+quieto
+onde
+foto chegou
+placas
+espera 60
+pega 0
+espera 10
+vai -83.5 64 82
+olha 180 8
+espera 80
+foto cemiterio
+vai 0.5 64 12
+olha 0 0
+espera 80
+foto avenida
+olha 180 0
+espera 10
+foto praca
+fim

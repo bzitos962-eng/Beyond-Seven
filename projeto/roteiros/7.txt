@@ -1,0 +1,59 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem estacao
+espera 60
+vai 0.5 64 -48
+olha 180 -5
+espera 60
+foto f1
+alvo
+ate mapa 200
+espera 100
+vai 0.5 64 -60
+olha 180 3
+espera 20
+foto f2
+alvo
+espera 14
+foto f2b
+fecha
+ate floresta 200
+vai 0.5 64 -75
+olha 180 -3
+espera 40
+foto f3
+anda -17.5 -102 2 400
+olha 200 0
+foto f4
+filme anjo 60 20
+olha 20 0
+espera 20
+foto f4b
+anda 6 -118 2 300
+olha 170 0
+camera
+espera 15
+foto f5_seta
+camera
+anda 9 -122 2 300
+anda -21 -144 2 400
+anda -6 -151 2 300
+ate fugir 200
+espera 2
+olha 0 -15
+filme foge 26 6
+anda 3 -157 2 300
+olha 45 -6
+filme corre 26 2
+anda 13.5 -164 2 300
+olha 0 -8
+foto f7
+anda 20 -182 1.5 300
+foto f8
+alvo
+ate tunel 300
+espera 60
+foto f9
+fim

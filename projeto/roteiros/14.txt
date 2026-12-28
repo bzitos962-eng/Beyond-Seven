@@ -1,0 +1,62 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem viagem
+espera 90
+foto v1
+olha 150 5
+espera 10
+foto v2
+tecla left 1
+espera 4
+tecla left 0
+espera 20
+olha 180 5
+foto v3_esq
+tecla right 1
+espera 4
+tecla right 0
+espera 20
+tecla right 1
+espera 4
+tecla right 0
+espera 20
+foto v3_dir
+olha 120 8
+foto v3_janela
+celular
+espera 12
+foto v4_msg
+fecha
+olha 180 5
+espera 330
+filme apagao 60 10
+espera 90
+foto cabisbaixo
+espera 260
+celular
+espera 12
+clica .5 .88
+espera 6
+foto v4_mapa
+espera 30
+fecha
+filme todos 620 10
+filme fim 200 20
+olha 180 5
+ate descer 1500
+espera 40
+foto d1
+tecla use 1
+ate horario 200
+tecla use 0
+olha 180 0
+espera 20
+foto d2
+espera 60
+foto d3
+espera 100
+olha 90 0
+foto d4
+fim

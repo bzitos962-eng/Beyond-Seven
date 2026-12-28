@@ -1,0 +1,62 @@
+novo
+espera 20
+quieto
+espera 60
+filme briga 520 20
+ate rua 900
+espera 40
+foto casa
+olha 180 0
+espera 60
+foto rua
+olha 180 0
+espera 20
+foto rua2
+olha 0 5
+foto rua3
+vai 602 64 40
+olha 180 4
+filme carro 260 13
+vai 600 64 34
+olha 60 5
+espera 10
+foto vizinho
+olha -50 5
+espera 10
+foto casa2
+olha -100 5
+espera 10
+foto maecarro
+vai 606.5 64 40
+espera 200
+olha 40 0
+filme passa 200 10
+anda 606.5 9.5 2 500
+ate esperar 200
+olha 180 0
+espera 10
+foto ponto
+alvo
+espera 12
+foto horario
+fecha
+olha -10 0
+espera 60
+foto vem1
+espera 30
+foto vem2
+olha 90 5
+espera 60
+foto vem3
+ate embarcar 100
+espera 200
+olha 60 5
+foto parado
+vai 612.5 64 26.5
+espera 2
+olha 60 5
+espera 4
+vai 606.5 64 9.5
+onibus
+ate viagem 100
+fim

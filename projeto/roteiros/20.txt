@@ -1,0 +1,9 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem fugir
+espera 24
+olha 0 -5
+filme corre 74 2
+fim

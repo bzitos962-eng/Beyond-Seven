@@ -1,0 +1,16 @@
+novo
+espera 20
+quieto
+espera 60
+filme briga 520 20
+ate rua 900
+espera 30
+vai 602 64 30
+olha -40 0
+espera 20
+foto casa
+vai 598 64 52
+olha -130 5
+espera 20
+foto casa3
+fim

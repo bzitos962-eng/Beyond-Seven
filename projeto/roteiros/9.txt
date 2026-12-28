@@ -1,0 +1,30 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem fotos
+cmd alem onibus
+ate onibus 500
+olha 60 0
+foto o1
+onibus
+espera 14
+foto o2
+aperta 1
+espera 700
+filme lia 60 30
+olha 118 8
+espera 20
+foto lia1
+olha 135 8
+espera 10
+foto o3
+olha 180 5
+ate andar 1500
+espera 40
+foto o4
+anda 607.2 44.5 1.5 500
+foto o5
+espera 300
+filme fimv 700 60
+fim

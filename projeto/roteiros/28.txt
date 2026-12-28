@@ -1,0 +1,11 @@
+novo
+quieto
+espera 40
+cmd alem fim
+espera 200
+foto luz1
+espera 200
+foto luz2
+espera 120
+foto luz3
+fim

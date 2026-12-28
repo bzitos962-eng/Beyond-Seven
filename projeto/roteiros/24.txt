@@ -1,0 +1,11 @@
+novo
+quieto
+cmd alem andar
+espera 60
+vai 604.6 64 46.5
+olha -90 -4
+espera 40
+foto acena1
+espera 6
+foto acena2
+fim

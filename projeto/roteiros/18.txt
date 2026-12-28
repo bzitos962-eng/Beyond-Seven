@@ -1,0 +1,50 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem telefone
+ate telefone 200
+espera 100
+vai -3.6 64 146.5
+olha 90 2
+espera 10
+foto tel
+olha 110 5
+vai -3 64 148.5
+foto tel2
+vai 0 64 146
+olha 90 0
+foto tel3
+cmd alem cidade
+espera 80
+vai 0.5 64 48
+olha 180 0
+espera 60
+foto av
+olha -120 -20
+foto poste
+vai 6 64 43
+olha 120 5
+espera 10
+foto carro
+susto observador
+filme s_observador 30 3
+espera 10
+susto sem_rosto
+filme s_sem_rosto 30 3
+espera 10
+susto passageiro_a
+filme s_passageiro_a 30 3
+espera 10
+susto passageiro_c
+filme s_passageiro_c 30 3
+espera 10
+cmd alem vila
+espera 100
+vai -30 64 84.5
+olha 60 0
+espera 60
+foto vila
+olha -120 0
+foto vila2
+fim

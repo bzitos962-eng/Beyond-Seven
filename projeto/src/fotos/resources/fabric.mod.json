@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "setealemfotos", "version": "1", "entrypoints": {"client": ["setealem.cliente.Fotografo"]}}

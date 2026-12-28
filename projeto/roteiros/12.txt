@@ -1,0 +1,30 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem cidade
+espera 60
+susto observador
+filme s_obs 20 4
+espera 20
+susto afogado
+filme s_afo 20 5
+espera 20
+susto sem_rosto
+filme s_sem 20 5
+espera 20
+susto passageiro_a
+filme s_pa 20 5
+espera 20
+susto passageiro_b
+filme s_pb 20 5
+espera 20
+susto passageiro_d
+filme s_pd 20 5
+celular
+espera 14
+clica .555 .88
+foto cel_fotos
+clica .61 .88
+foto cel_ajuda
+fim

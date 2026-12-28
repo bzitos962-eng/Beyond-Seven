@@ -1,0 +1,6 @@
+novo
+quieto
+espera 40
+cmd alem fim
+filme abraco 1300 25
+fim

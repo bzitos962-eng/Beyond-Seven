@@ -1,0 +1,63 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem posto
+ate posto 300
+vai 6 64 100
+olha -60 -5
+espera 60
+foto g1
+vai 18.5 64 104.5
+olha -90 10
+espera 30
+foto g1b
+alvo
+ate galao 100
+vai 24.5 64 104.5
+olha -100 5
+espera 40
+foto g2
+ate galao 300
+espera 100
+alvo
+ate bomba 200
+alvo
+ate gerador 200
+vai 27 64 118
+olha 200 5
+espera 20
+foto g3
+espera 60
+alvo
+ate radio 200
+espera 60
+vai 8 64 98
+olha -65 -8
+espera 40
+foto g4_luz
+vai 26 64 104.5
+olha -110 5
+espera 100
+foto g5
+alvo
+espera 20
+foto g6_radio
+freq 0
+espera 170
+foto g7_radio
+freq 1
+espera 170
+freq 2
+espera 170
+foto g7c
+ate vidro 200
+espera 20
+olha 63 3
+filme vidro 300 20
+ate vidro 500
+anda 21 104.5 1 200
+anda 0.5 100 2 300
+anda 0.5 64 2 400
+ate cidade 300
+fim

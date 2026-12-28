@@ -1,0 +1,14 @@
+novo
+espera 60
+foto filme
+tecla jump 1
+espera 6
+tecla jump 0
+ate rua 60
+espera 60
+foto pulou
+onde
+espera 260
+foto depois
+onde
+fim

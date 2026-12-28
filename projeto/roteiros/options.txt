@@ -1,0 +1,10 @@
+lang:pt_br
+guiScale:2
+renderDistance:8
+soundCategory_master:0.0
+onboardAccessibility:false
+tutorialStep:none
+maxFps:60
+fullscreen:false
+skipMultiplayerWarning:true
+pauseOnLostFocus:false

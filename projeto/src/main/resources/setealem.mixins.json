@@ -1,0 +1,1 @@
+{ "required": true, "package": "setealem.mixin", "compatibilityLevel": "JAVA_21", "mixins": ["MundoMixin", "AguaMixin", "SentadoMixin"], "client": ["CameraMixin", "GuiMixin", "InicioMixin", "FundoMixin", "NevoaMixin", "CeuMixin", "SomMixin", "MusicaMixin", "LenteMixin"], "injectors": { "defaultRequire": 1 } }

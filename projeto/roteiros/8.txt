@@ -1,0 +1,68 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem tunel
+ate tunel 300
+espera 40
+foto t1
+anda 0.5 -278 1 300
+olha 120 0
+espera 20
+foto t2
+olha 180 0
+anda 0.5 -302 1 400
+ate garagem 300
+espera 60
+foto t3
+vai -2 64 -308
+olha 230 0
+espera 20
+foto t4
+alvo
+espera 14
+foto t5
+fecha
+espera 200
+alvo
+espera 30
+foto t6
+espera 900
+alvo
+espera 14
+foto t7
+fecha
+ate porta 600
+vai 0.5 64 -324
+olha 180 0
+espera 60
+foto t8
+filme acende 60 20
+alvo
+ate casa 200
+espera 100
+vai 0.5 64 -332.5
+olha 150 3
+espera 20
+foto t9
+olha 210 3
+foto t9b
+alvo
+espera 16
+foto t10
+fecha
+espera 60
+olha 0 0
+filme casa 120 8
+ate atender 400
+olha 20 0
+foto t12
+celular
+espera 40
+foto t13
+ate sair 1100
+alvo
+ate onibus 400
+espera 60
+foto t14
+fim

@@ -1,0 +1,13 @@
+novo
+espera 20
+quieto
+gui 0
+cmd alem onibus
+espera 260
+vai -3.5 64 141.5
+olha -52 -8
+espera 60
+foto m2
+espera 3
+foto m2b
+fim

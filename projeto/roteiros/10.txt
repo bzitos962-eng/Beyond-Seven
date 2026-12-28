@@ -1,0 +1,14 @@
+novo
+espera 20
+quieto
+espera 40
+cmd alem onibus
+ate onibus 500
+onibus
+espera 14
+foto n0
+aperta 0
+espera 100
+filme novo 500 60
+filme novof 400 50
+fim

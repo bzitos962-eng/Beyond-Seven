@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "setealem",
+  "version": "${version}",
+  "name": "Sete Além: A Última Viagem / Beyond Seven: The Last Ride",
+  "description": "Você brigou em casa, saiu batendo a porta e pegou o último ônibus. Ele não vai para onde você pensa.\n\nYou had a fight at home, slammed the door and took the last bus. It is not going where you think.",
+  "authors": ["Felipe S.V"],
+  "icon": "assets/setealem/icon.png",
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": { "main": ["setealem.SeteAlem"], "client": ["setealem.cliente.Cliente"] },
+  "mixins": ["setealem.mixins.json"],
+  "accessWidener": "setealem.accesswidener",
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}

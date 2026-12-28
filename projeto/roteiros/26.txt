@@ -1,0 +1,8 @@
+novo
+quieto
+espera 40
+cmd alem fotos
+espera 10
+cmd alem fim
+filme abraco 1500 30
+fim
